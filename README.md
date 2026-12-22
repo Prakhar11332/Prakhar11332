@@ -28,4 +28,3 @@ I'm a **B.Tech Artificial Intelligence and Engineering** student who likes turni
   <img src="https://www.gitskins.com/api/section/atlas-log?username=prakhar11332&mode=dark&v=2026-12-22" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Project map and cards made with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub>
